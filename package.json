@@ -1,0 +1,11 @@
+{
+  "name": "myprojects-api",
+  "version": "1.0.0",
+  "description": "Projects API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "shamik kumar paul",
+  "license": "ISC"
+}
