@@ -4,14 +4,21 @@
   "description": "Projects API",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
-    "test": "node test.js",
+    "start": "node dist/index.js",
+    "dev": "nodemon --exec tsx src/index.ts",
+    "dist": "tsc",
+    "build": "tsc",
     "prepare": "husky"
   },
   "author": "shamik kumar paul",
   "license": "ISC",
   "devDependencies": {
+    "@types/node": "^26.6.12",
     "husky": "^9.1.7",
-    "lint-staged": "^16.4.0"
+    "lint-staged": "^16.4.0",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
   }
 }
